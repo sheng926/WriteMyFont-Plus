@@ -53,7 +53,8 @@ FontDrawer 是一個基於 HTML5 Canvas 的字型繪製工具，允許使用者�
 
 ## 貢獻者
 
-- **開發者**：[@buttaiwan](https://x.com/buttaiwan)
+- **原始開發者**：[@buttaiwan](https://x.com/buttaiwan)（But Ko）
+- **擴充版本開發者暨維護者**：[@sheng926](https://github.com/sheng926)（Jason Wen）
 - **感謝**：
   - [potrace.js](https://github.com/kilobtye/potrace)
   - [opentype.js](https://github.com/opentypejs/opentype.js)
